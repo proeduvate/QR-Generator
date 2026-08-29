@@ -44,7 +44,14 @@ Your app will be live at: `https://YOUR_USERNAME.github.io/qr-generator`
 
 ---
 
-## Alternative Deployments
+### Deploy to Vercel
+A `vercel.json` file is configured in the repository to serve the static site directly from the root directory (`.`) without requiring a framework build step.
+
+To deploy:
+```bash
+npx vercel
+```
+Or connect your GitHub repository directly in the [Vercel Dashboard](https://vercel.com/new).
 
 ### Deploy to Custom Domain
 Add a `CNAME` file with your domain:
