@@ -4,7 +4,7 @@
  * GitHub Pages optimized with automatic cache busting
  */
 
-const CACHE_VERSION = 'v17'; // Increment this to bust all caches
+const CACHE_VERSION = 'v18'; // Increment this to bust all caches
 const CACHE_NAME = 'qrtist-' + CACHE_VERSION;
 const RUNTIME_CACHE = 'qrtist-runtime-' + CACHE_VERSION;
 
@@ -13,6 +13,8 @@ const FILES_TO_CACHE = [
     './index.html',
     './manifest.json',
     './logo.svg',
+    './proeduvate-logo.png',
+    './proeduvate-logo-black.png',
     './js/main.js',
     './js/core/polyfill.js',
     './js/core/state.js',
